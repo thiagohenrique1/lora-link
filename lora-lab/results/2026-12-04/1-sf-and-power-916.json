@@ -1,0 +1,298 @@
+[
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 12,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true,
+    "rssi": -120.8,
+    "snr": -12.6,
+    "snr_min": -14.5,
+    "fe": -428
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true,
+    "rssi": -121.4,
+    "snr": -12.8,
+    "snr_min": -14.25,
+    "fe": 412
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 8,
+    "bad": 0,
+    "pre": 9,
+    "hdr": 8,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.8,
+    "snr": -15.8,
+    "snr_min": -16.75,
+    "fe": -394
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -121.9,
+    "snr": -14.8,
+    "snr_min": -16.25,
+    "fe": 414
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 9,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 3,
+    "bad": 0,
+    "pre": 8,
+    "hdr": 3,
+    "hdrerr": 0,
+    "air_ms": 230,
+    "finished": true,
+    "rssi": -122.0,
+    "snr": -14.3,
+    "snr_min": -15.0,
+    "fe": 3648
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 6,
+    "bad": 1,
+    "pre": 10,
+    "hdr": 7,
+    "hdrerr": 0,
+    "air_ms": 230,
+    "finished": true,
+    "rssi": -121.3,
+    "snr": -13.9,
+    "snr_min": -14.75,
+    "fe": 400
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 8,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 1,
+    "bad": 0,
+    "pre": 9,
+    "hdr": 1,
+    "hdrerr": 2,
+    "air_ms": 132,
+    "finished": true,
+    "rssi": -121.0,
+    "snr": -12.8,
+    "snr_min": -12.75,
+    "fe": -353
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 2,
+    "bad": 0,
+    "pre": 12,
+    "hdr": 2,
+    "hdrerr": 4,
+    "air_ms": 132,
+    "finished": true,
+    "rssi": -119.0,
+    "snr": -12.2,
+    "snr_min": -12.5,
+    "fe": 410
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 7,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 0,
+    "bad": 0,
+    "pre": 2,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 74,
+    "finished": true
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 0,
+    "bad": 0,
+    "pre": 0,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 74,
+    "finished": true
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 12,
+   "cr": 8,
+   "pw": 14,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 8,
+    "good": 1,
+    "bad": 2,
+    "pre": 7,
+    "hdr": 3,
+    "hdrerr": 1,
+    "air_ms": 1843,
+    "finished": true,
+    "rssi": -127.5,
+    "snr": -20.8,
+    "snr_min": -20.75,
+    "fe": -401
+   },
+   "gustavo->thiago": {
+    "sent": 8,
+    "good": 5,
+    "bad": 1,
+    "pre": 8,
+    "hdr": 6,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true,
+    "rssi": -127.4,
+    "snr": -19.9,
+    "snr_min": -21.0,
+    "fe": 405
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 12,
+   "cr": 8,
+   "pw": 10,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 8,
+    "good": 0,
+    "bad": 0,
+    "pre": 4,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true
+   },
+   "gustavo->thiago": {
+    "sent": 8,
+    "good": 0,
+    "bad": 0,
+    "pre": 6,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 12,
+   "cr": 8,
+   "pw": 5,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 8,
+    "good": 0,
+    "bad": 0,
+    "pre": 2,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true
+   },
+   "gustavo->thiago": {
+    "sent": 8,
+    "good": 0,
+    "bad": 0,
+    "pre": 0,
+    "hdr": 0,
+    "hdrerr": 0,
+    "air_ms": 1843,
+    "finished": true
+   }
+  }
+ ]
+]

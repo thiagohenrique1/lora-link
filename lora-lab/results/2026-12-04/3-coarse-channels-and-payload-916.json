@@ -1,0 +1,522 @@
+[
+ [
+  {
+   "f": 902.3,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 8,
+    "bad": 0,
+    "pre": 9,
+    "hdr": 8,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.8,
+    "snr": -16.7,
+    "snr_min": -18.5,
+    "fe": -400
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.3,
+    "snr": -14.0,
+    "snr_min": -15.75,
+    "fe": 410
+   }
+  }
+ ],
+ [
+  {
+   "f": 905.0,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 8,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 8,
+    "hdrerr": 1,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.5,
+    "snr": -15.5,
+    "snr_min": -16.25,
+    "fe": -394
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 7,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 7,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -121.1,
+    "snr": -17.7,
+    "snr_min": -18.25,
+    "fe": -144
+   }
+  }
+ ],
+ [
+  {
+   "f": 915.5,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -115.7,
+    "snr": -8.2,
+    "snr_min": -10.5,
+    "fe": -398
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 11,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -114.9,
+    "snr": -6.4,
+    "snr_min": -7.5,
+    "fe": 413
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 7,
+    "bad": 0,
+    "pre": 11,
+    "hdr": 7,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -123.1,
+    "snr": -15.5,
+    "snr_min": -17.0,
+    "fe": -400
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.5,
+    "snr": -14.9,
+    "snr_min": -15.75,
+    "fe": 1539
+   }
+  }
+ ],
+ [
+  {
+   "f": 918.5,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 8,
+    "bad": 1,
+    "pre": 10,
+    "hdr": 9,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -120.0,
+    "snr": -12.6,
+    "snr_min": -13.75,
+    "fe": -396
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 4,
+    "bad": 3,
+    "pre": 9,
+    "hdr": 7,
+    "hdrerr": 1,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -118.5,
+    "snr": -13.5,
+    "snr_min": -14.5,
+    "fe": -2994
+   }
+  }
+ ],
+ [
+  {
+   "f": 922.5,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 9,
+    "bad": 1,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -121.7,
+    "snr": -14.8,
+    "snr_min": -16.25,
+    "fe": -286
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 6,
+    "bad": 1,
+    "pre": 11,
+    "hdr": 7,
+    "hdrerr": 1,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -119.7,
+    "snr": -15.6,
+    "snr_min": -17.75,
+    "fe": 421
+   }
+  }
+ ],
+ [
+  {
+   "f": 927.5,
+   "bw": 125,
+   "sf": 10,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -122.5,
+    "snr": -14.4,
+    "snr_min": -15.5,
+    "fe": -403
+   },
+   "gustavo->thiago": {
+    "sent": 10,
+    "good": 10,
+    "bad": 0,
+    "pre": 10,
+    "hdr": 10,
+    "hdrerr": 0,
+    "air_ms": 461,
+    "finished": true,
+    "rssi": -121.1,
+    "snr": -13.3,
+    "snr_min": -13.75,
+    "fe": 418
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 12,
+   "cr": 5,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 13,
+    "bad": 5,
+    "pre": 20,
+    "hdr": 18,
+    "hdrerr": 0,
+    "air_ms": 2433,
+    "finished": true,
+    "rssi": -124.1,
+    "snr": -15.3,
+    "snr_min": -16.0,
+    "fe": -442
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 18,
+    "bad": 2,
+    "pre": 21,
+    "hdr": 20,
+    "hdrerr": 0,
+    "air_ms": 2433,
+    "finished": true,
+    "rssi": -123.7,
+    "snr": -14.9,
+    "snr_min": -17.0,
+    "fe": 375
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 125,
+   "sf": 11,
+   "cr": 5,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 14,
+    "bad": 5,
+    "pre": 21,
+    "hdr": 19,
+    "hdrerr": 0,
+    "air_ms": 1298,
+    "finished": true,
+    "rssi": -123.9,
+    "snr": -14.7,
+    "snr_min": -16.75,
+    "fe": -396
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 14,
+    "bad": 5,
+    "pre": 20,
+    "hdr": 19,
+    "hdrerr": 0,
+    "air_ms": 1298,
+    "finished": true,
+    "rssi": -124.7,
+    "snr": -16.0,
+    "snr_min": -17.5,
+    "fe": 381
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 62.5,
+   "sf": 9,
+   "cr": 5,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 12,
+    "bad": 5,
+    "pre": 20,
+    "hdr": 17,
+    "hdrerr": 1,
+    "air_ms": 649,
+    "finished": true,
+    "rssi": -123.5,
+    "snr": -12.7,
+    "snr_min": -13.5,
+    "fe": -386
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 16,
+    "bad": 2,
+    "pre": 22,
+    "hdr": 18,
+    "hdrerr": 0,
+    "air_ms": 649,
+    "finished": true,
+    "rssi": -122.8,
+    "snr": -12.5,
+    "snr_min": -13.25,
+    "fe": 390
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 62.5,
+   "sf": 9,
+   "cr": 8,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 10,
+    "bad": 4,
+    "pre": 21,
+    "hdr": 14,
+    "hdrerr": 0,
+    "air_ms": 920,
+    "finished": true,
+    "rssi": -123.9,
+    "snr": -13.0,
+    "snr_min": -14.75,
+    "fe": -383
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 6,
+    "bad": 2,
+    "pre": 20,
+    "hdr": 8,
+    "hdrerr": 3,
+    "air_ms": 920,
+    "finished": true,
+    "rssi": -123.7,
+    "snr": -13.5,
+    "snr_min": -14.5,
+    "fe": 402
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 31.25,
+   "sf": 9,
+   "cr": 5,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 17,
+    "bad": 3,
+    "pre": 20,
+    "hdr": 20,
+    "hdrerr": 0,
+    "air_ms": 1544,
+    "finished": true,
+    "rssi": -123.6,
+    "snr": -7.9,
+    "snr_min": -10.0,
+    "fe": -420
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 17,
+    "bad": 3,
+    "pre": 20,
+    "hdr": 20,
+    "hdrerr": 0,
+    "air_ms": 1544,
+    "finished": true,
+    "rssi": -122.1,
+    "snr": -7.6,
+    "snr_min": -9.5,
+    "fe": 382
+   }
+  }
+ ],
+ [
+  {
+   "f": 916.0,
+   "bw": 15.6,
+   "sf": 7,
+   "cr": 5,
+   "pw": 22,
+   "pre": 12
+  },
+  {
+   "thiago->gustavo": {
+    "sent": 20,
+    "good": 14,
+    "bad": 5,
+    "pre": 21,
+    "hdr": 19,
+    "hdrerr": 1,
+    "air_ms": 814,
+    "finished": true,
+    "rssi": -123.1,
+    "snr": -4.7,
+    "snr_min": -6.5,
+    "fe": -384
+   },
+   "gustavo->thiago": {
+    "sent": 20,
+    "good": 20,
+    "bad": 0,
+    "pre": 21,
+    "hdr": 20,
+    "hdrerr": 0,
+    "air_ms": 814,
+    "finished": true,
+    "rssi": -122.5,
+    "snr": -5.7,
+    "snr_min": -7.75,
+    "fe": 386
+   }
+  }
+ ]
+]

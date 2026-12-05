@@ -1,0 +1,4 @@
+# One app partition and no update slots, so the board always boots this firmware.
+# Name,   Type, SubType, Offset,  Size
+nvs,      data, nvs,     0x9000,  0x5000
+app0,     app,  factory, 0x10000, 0x3F0000

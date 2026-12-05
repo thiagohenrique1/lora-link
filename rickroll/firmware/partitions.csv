@@ -1,0 +1,4 @@
+# One big app partition so the whole video fits inside the firmware image.
+# Name,   Type, SubType, Offset,  Size
+nvs,      data, nvs,     0x9000,  0x5000
+app0,     app,  factory, 0x10000, 0x3F0000

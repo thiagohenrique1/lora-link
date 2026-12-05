@@ -1,0 +1,10 @@
+.venv/
+.pio/
+__pycache__/
+
+# The source video and everything made from it.
+rickroll/video/
+rickroll/firmware/data/video.bin
+
+# Output of new experiment runs. Runs worth keeping are copied to lora-lab/results/.
+lora-lab/logs/

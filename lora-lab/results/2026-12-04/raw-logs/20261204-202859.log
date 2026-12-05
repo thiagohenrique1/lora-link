@@ -1,0 +1,87 @@
+20:28:59     0.321 gustavo bridge: {"event":"status","serial_open":true,"paused":false,"baud":115200}
+20:28:59     0.425 thiago  < load:0x403c9700,len:0xbd8
+20:28:59     0.425 thiago  < load:0x403cc700,len:0x2a0c
+20:28:59     0.425 thiago  < entry 0x403c98d0
+20:28:59     0.425 thiago  < E (92) esp_core_dump_flash: No core dump partition found!
+20:28:59     0.425 thiago  < E (92) esp_core_dump_flash: No core dump partition found!
+20:29:00     1.319 gustavo < pre rssi=-106.0
+20:29:02     2.828 thiago  < boot node=2BC8 radio=0
+20:29:02     2.829 thiago  > id
+20:29:02     2.862 gustavo < pre rssi=-107.0
+20:29:02     2.929 thiago  < ok id node=2BC8 fw=lora-lab-1 radio=0 uptime_ms=2518
+20:29:02     2.929 thiago  < ok id-cfg f=915.0000 bw=125.00 sf=12 cr=8 pw=22 pre=12 sync=18
+20:29:02     2.929 gustavo > id
+20:29:02     3.078 gustavo < ok id node=6590 fw=lora-lab-1 radio=0 uptime_ms=106085
+20:29:02     3.078 gustavo < ok id-cfg f=915.0000 bw=125.00 sf=12 cr=8 pw=22 pre=12 sync=18
+20:29:02     3.078 thiago  > cfg f=916.0 bw=125 sf=12 cr=8 pw=22 pre=12
+20:29:02     3.129 thiago  < ok cfg f=916.0000 bw=125.00 sf=12 cr=8 pw=22 pre=12 sync=18
+20:29:02     3.129 gustavo > cfg f=916.0 bw=125 sf=12 cr=8 pw=22 pre=12
+20:29:02     3.280 gustavo < ok cfg f=916.0000 bw=125.00 sf=12 cr=8 pw=22 pre=12 sync=18
+20:29:02     3.280 thiago  > beacon n=6 gap=800 len=16
+20:29:02     3.329 thiago  < ok beacon started n=6
+20:29:02     3.329 thiago  < beacon seq=1/6
+20:29:02     3.473 gustavo < pre rssi=-102.0
+20:29:03     4.206 gustavo < hdr
+20:29:04     5.225 gustavo < rx len=16 rssi=-124.0 snr=-15.00 fe=-395 crc=1 hex=4c4c2c324243382c312c362c2e2e2e2e txt=LL,2BC8,1,6,....
+20:29:04     5.232 thiago  < ok tx len=16 air_ms=1843
+20:29:05     6.033 thiago  < beacon seq=2/6
+20:29:05     6.142 gustavo < pre rssi=-107.0
+20:29:06     6.858 gustavo < hdr
+20:29:07     7.835 thiago  < ok tx len=16 air_ms=1843
+20:29:07     7.887 gustavo < rx len=16 rssi=-119.0 snr=-13.50 fe=-409 crc=1 hex=4c4c2c324243382c322c362c2e2e2e2e txt=LL,2BC8,2,6,....
+20:29:08     8.636 thiago  < beacon seq=3/6
+20:29:08     8.795 gustavo < pre rssi=-109.0
+20:29:08     9.517 gustavo < hdr
+20:29:09    10.519 gustavo < rx len=16 rssi=-122.0 snr=-13.50 fe=-418 crc=1 hex=4c4c2c324243382c332c362c2e2e2e2e txt=LL,2BC8,3,6,....
+20:29:09    10.539 thiago  < ok tx len=16 air_ms=1843
+20:29:10    11.340 thiago  < beacon seq=4/6
+20:29:10    11.465 gustavo < pre rssi=-110.0
+20:29:11    12.180 gustavo < hdr
+20:29:12    13.143 thiago  < ok tx len=16 air_ms=1843
+20:29:12    13.212 gustavo < rx len=16 rssi=-123.0 snr=-15.50 fe=-424 crc=1 hex=4c4c2c324243382c342c362c2e2e2e2e txt=LL,2BC8,4,6,....
+20:29:13    13.944 thiago  < beacon seq=5/6
+20:29:13    14.138 gustavo < pre rssi=-108.0
+20:29:14    14.849 gustavo < hdr
+20:29:15    15.846 thiago  < ok tx len=16 air_ms=1843
+20:29:15    15.866 gustavo < rx len=16 rssi=-122.0 snr=-14.25 fe=-430 crc=1 hex=4c4c2c324243382c352c362c2e2e2e2e txt=LL,2BC8,5,6,....
+20:29:16    16.648 thiago  < beacon seq=6/6
+20:29:16    16.792 gustavo < pre rssi=-109.0
+20:29:16    17.503 gustavo < hdr
+20:29:17    18.450 thiago  < ok tx len=16 air_ms=1843
+20:29:17    18.450 thiago  < ok beacon done
+20:29:17    18.509 gustavo < rx len=16 rssi=-121.0 snr=-14.50 fe=-433 crc=1 hex=4c4c2c324243382c362c362c2e2e2e2e txt=LL,2BC8,6,6,....
+20:29:19    19.950 #       916.000MHz SF12 BW125 CR4/8 22dBm            thiago->gustavo: 6/6 ok, 0 bad, pre=6 hdr=6 hdrerr=0 rssi=-121.8 snr=-14.4 (min -15.5) fe=-418Hz
+20:29:19    19.951 gustavo > beacon n=6 gap=800 len=16
+20:29:19    20.076 gustavo < ok beacon started n=6
+20:29:19    20.076 gustavo < beacon seq=1/6
+20:29:19    20.152 thiago  < pre rssi=-109.0
+20:29:20    20.954 thiago  < hdr
+20:29:21    21.955 thiago  < rx len=16 rssi=-121.0 snr=-12.75 fe=445 crc=1 hex=4c4c2c363539302c312c362c2e2e2e2e txt=LL,6590,1,6,....
+20:29:21    22.011 gustavo < ok tx len=16 air_ms=1843
+20:29:22    22.727 gustavo < beacon seq=2/6
+20:29:22    22.856 thiago  < pre rssi=-108.0
+20:29:22    23.557 thiago  < hdr
+20:29:24    24.659 thiago  < rx len=16 rssi=-122.0 snr=-13.00 fe=431 crc=1 hex=4c4c2c363539302c322c362c2e2e2e2e txt=LL,6590,2,6,....
+20:29:24    24.674 gustavo < ok tx len=16 air_ms=1843
+20:29:24    25.389 gustavo < beacon seq=3/6
+20:29:24    25.560 thiago  < pre rssi=-109.0
+20:29:25    26.261 thiago  < hdr
+20:29:26    27.250 gustavo < ok tx len=16 air_ms=1843
+20:29:26    27.262 thiago  < rx len=16 rssi=-122.0 snr=-12.50 fe=416 crc=1 hex=4c4c2c363539302c332c362c2e2e2e2e txt=LL,6590,3,6,....
+20:29:27    28.057 gustavo < beacon seq=4/6
+20:29:27    28.164 thiago  < pre rssi=-108.0
+20:29:28    28.865 thiago  < hdr
+20:29:29    29.909 gustavo < ok tx len=16 air_ms=1843
+20:29:29    29.966 thiago  < rx len=16 rssi=-121.0 snr=-12.50 fe=409 crc=1 hex=4c4c2c363539302c342c362c2e2e2e2e txt=LL,6590,4,6,....
+20:29:30    30.704 gustavo < beacon seq=5/6
+20:29:30    30.867 thiago  < pre rssi=-108.0
+20:29:30    31.568 thiago  < hdr
+20:29:31    32.558 gustavo < ok tx len=16 air_ms=1843
+20:29:31    32.570 thiago  < rx len=16 rssi=-122.0 snr=-13.00 fe=401 crc=1 hex=4c4c2c363539302c352c362c2e2e2e2e txt=LL,6590,5,6,....
+20:29:32    33.382 gustavo < beacon seq=6/6
+20:29:32    33.471 thiago  < pre rssi=-109.0
+20:29:33    34.172 thiago  < hdr
+20:29:34    35.215 gustavo < ok tx len=16 air_ms=1843
+20:29:34    35.215 gustavo < ok beacon done
+20:29:34    35.273 thiago  < rx len=16 rssi=-121.0 snr=-12.50 fe=397 crc=1 hex=4c4c2c363539302c362c362c2e2e2e2e txt=LL,6590,6,6,....
+20:29:36    36.715 #       916.000MHz SF12 BW125 CR4/8 22dBm            gustavo->thiago: 6/6 ok, 0 bad, pre=6 hdr=6 hdrerr=0 rssi=-121.5 snr=-12.7 (min -13.0) fe=416Hz

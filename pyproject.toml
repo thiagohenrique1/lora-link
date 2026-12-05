@@ -1,0 +1,20 @@
+[project]
+name = "lora-link"
+version = "0.1.0"
+description = "LoRa link experiments between two LilyGO T3-S3 boards"
+requires-python = ">=3.10"
+dependencies = [
+    "pyserial>=3.5",
+    "esptool>=5.0",
+    "platformio>=6.1",
+    "numpy",
+    "pillow",
+    "yt-dlp",
+    "esp-bridge",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.sources]
+esp-bridge = { git = "https://github.com/gustavomoura628/esp-bridge.git", rev = "2059707bbb6e0f617986a3f961fac7d251a57256" }
